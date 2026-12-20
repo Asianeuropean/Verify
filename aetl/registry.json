@@ -1,5 +1,21 @@
 {
   "entity": "Asian & European Trading Limited",
   "updated": "2026-12-20",
-  "documents": []
+  "documents": [
+    {
+      "id": "AETL-2026-TEST-001",
+      "title": "Test document (no legal value)",
+      "issued": "2026-12-20",
+      "signed_at": "2026-12-20 19:45 CET",
+      "sha256": "626895271983ec7cf3ae5a1205ba9b70d1f85f780097f50806edd95985291644",
+      "status": "valid",
+      "note": "Test document, not a real issue",
+      "proof": "proofs/AETL-2026-TEST-001.pdf.ots",
+      "bitcoin": {
+        "status": "pending",
+        "date": "",
+        "block": ""
+      }
+    }
+  ]
 }
