@@ -1,6 +1,6 @@
 {
   "entity": "Asian & European Trading Limited",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "documents": [
     {
       "id": "AETL-2026-TEST-001",
@@ -8,9 +8,24 @@
       "issued": "2026-12-20",
       "signed_at": "2026-12-20 19:45 CET",
       "sha256": "626895271983ec7cf3ae5a1205ba9b70d1f85f780097f50806edd95985291644",
+      "status": "superseded",
+      "note": "Replaced by the version with clearer QR instructions",
+      "proof": "proofs/AETL-2026-TEST-001.pdf.ots",
+      "bitcoin": {
+        "status": "pending",
+        "date": "",
+        "block": ""
+      }
+    },
+    {
+      "id": "AETL-2026-TEST-001",
+      "title": "Test document (no legal value)",
+      "issued": "2026-12-21",
+      "signed_at": "",
+      "sha256": "d68f339748d2e52c7882ea62180e73360aeec5f3f0719e5086edaab5b7c670d6",
       "status": "valid",
       "note": "Test document, not a real issue",
-      "proof": "proofs/AETL-2026-TEST-001.pdf.ots",
+      "proof": "proofs/AETL-2026-TEST-001-v2.pdf.ots",
       "bitcoin": {
         "status": "pending",
         "date": "",
