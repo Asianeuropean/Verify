@@ -31,6 +31,21 @@
         "date": "",
         "block": ""
       }
+    },
+    {
+      "id": "AETL-2026-TEST-002",
+      "title": "Test document 2 (no legal value)",
+      "issued": "2026-12-21",
+      "signed_at": "",
+      "sha256": "1213d3b49eee7866663d542383ae674020123125f2bb54666f77a00a9ffa3cdd",
+      "status": "valid",
+      "note": "Test document, not a real issue",
+      "proof": "proofs/AETL-2026-TEST-002.pdf.ots",
+      "bitcoin": {
+        "status": "pending",
+        "date": "",
+        "block": ""
+      }
     }
   ]
 }
