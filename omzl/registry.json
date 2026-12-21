@@ -1,6 +1,6 @@
 {
   "entity": "Orbis Mining Zambia Limited",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "documents": [
     {
       "id": "OMZL-2026-CIS-001",
@@ -11,7 +11,11 @@
       "status": "valid",
       "note": "",
       "proof": "proofs/OMZL-2026-CIS-001_newlook_6a10a462.pdf.ots",
-      "bitcoin": { "status": "pending", "date": "", "block": "" }
+      "bitcoin": {
+        "status": "confirmed",
+        "date": "2026-12-20",
+        "block": "980959"
+      }
     },
     {
       "id": "OMZL-2026-CIS-001",
@@ -22,7 +26,11 @@
       "status": "valid",
       "note": "",
       "proof": "proofs/OMZL-2026-CIS-001_oldlook_c829d860.pdf.ots",
-      "bitcoin": { "status": "pending", "date": "", "block": "" }
+      "bitcoin": {
+        "status": "confirmed",
+        "date": "2026-12-20",
+        "block": "980959"
+      }
     }
   ]
 }
