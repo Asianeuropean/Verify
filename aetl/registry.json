@@ -46,6 +46,21 @@
         "date": "",
         "block": ""
       }
+    },
+    {
+      "id": "AETL-2026-001",
+      "title": "Propuesta de colaboracion, operacion de catodo de cobre",
+      "issued": "2026-12-21",
+      "signed_at": "",
+      "sha256": "75a12c249305f666b7b5f7d99063fd13bfd75d4c3b91d32459133f18846fe063",
+      "status": "valid",
+      "note": "",
+      "proof": "proofs/AETL-2026-001.pdf.ots",
+      "bitcoin": {
+        "status": "confirmed",
+        "date": "2026-12-21",
+        "block": "981031"
+      }
     }
   ]
 }
