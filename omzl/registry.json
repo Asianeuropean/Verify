@@ -31,6 +31,21 @@
         "date": "2026-12-20",
         "block": "980959"
       }
+    },
+    {
+      "id": "OMZL-2026-TEST-001",
+      "title": "Test document (no legal value)",
+      "issued": "2026-12-21",
+      "signed_at": "",
+      "sha256": "23a811b155c8997ce149aab2e1c3ff8f0745ea8188471ae2d2f083574cf8e121",
+      "status": "valid",
+      "note": "Test document, not a real issue",
+      "proof": "proofs/OMZL-2026-TEST-001.pdf.ots",
+      "bitcoin": {
+        "status": "pending",
+        "date": "",
+        "block": ""
+      }
     }
   ]
 }
